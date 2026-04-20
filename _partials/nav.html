@@ -1,0 +1,117 @@
+<nav id="main-nav">
+  <div class="nav-top">
+    <a href="index.html" class="nav-logo">
+      <img src="logo.avif" alt="사단법인대한과학진흥회 로고" style="height: 44px; width: auto; object-fit: contain;">
+      <div class="nav-logo-text">
+        <strong>사단법인대한과학진흥회</strong>
+        <span>Korea Science Oriented Association</span>
+      </div>
+    </a>
+
+    <div class="nav-menu">
+      <div class="nav-item"><a href="index.html" class="nav-link home-link" data-nav="home">HOME</a></div>
+
+      <div class="nav-item">
+        <a href="about.html" class="nav-link" data-nav="about">협회소개 <i class="fas fa-chevron-down nav-chevron"></i></a>
+        <div class="nav-dropdown">
+          <a href="about.html#greeting"><i class="fas fa-circle"></i>인사말</a>
+          <a href="about.html#mission"><i class="fas fa-circle"></i>비전 &amp; 미션</a>
+          <a href="about.html#values"><i class="fas fa-circle"></i>협회 연혁</a>
+          <a href="about.html#history"><i class="fas fa-circle"></i>찾아오시는길</a>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <a href="education.html" class="nav-link" data-nav="education">융합코딩교육 관리·운영 <i class="fas fa-chevron-down nav-chevron"></i></a>
+        <div class="nav-dropdown">
+          <a href="education.html#cert-details"><i class="fas fa-circle"></i>교육과정 소개</a>
+          <a href="education.html#cert-details"><i class="fas fa-circle"></i>강사 자격 안내</a>
+          <a href="apply.html"><i class="fas fa-circle"></i>교육 신청</a>
+          <a href="education.html#cert-details"><i class="fas fa-circle"></i>교육 일정</a>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <a href="training.html" class="nav-link" data-nav="training">강사양성·연수·관리감독 <i class="fas fa-chevron-down nav-chevron"></i></a>
+        <div class="nav-dropdown">
+          <a href="training.html"><i class="fas fa-circle"></i>강사양성 과정</a>
+          <a href="training.html"><i class="fas fa-circle"></i>연수 프로그램</a>
+          <a href="apply.html"><i class="fas fa-circle"></i>강사 관리</a>
+          <a href="apply.html"><i class="fas fa-circle"></i>자격증 조회</a>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <a href="support.html" class="nav-link" data-nav="support">고객센터 <i class="fas fa-chevron-down nav-chevron"></i></a>
+        <div class="nav-dropdown">
+          <a href="support.html#notice"><i class="fas fa-circle"></i>공지사항</a>
+          <a href="support.html#faq"><i class="fas fa-circle"></i>FAQ</a>
+          <a href="support.html#inquiry"><i class="fas fa-circle"></i>1:1 문의</a>
+          <a href="support.html#location"><i class="fas fa-circle"></i>자료실</a>
+        </div>
+      </div>
+    </div>
+
+    <div style="display:flex;align-items:center;gap:6px;">
+      <button class="nav-login" onclick="document.getElementById('login-modal').style.display='flex'"><i class="fas fa-user" style="font-size:11px;"></i>로그인/가입하기</button>
+      <button class="nav-mobile-btn" onclick="toggleMobile()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-nav-item"><a href="index.html" class="mobile-nav-link" data-nav="home">HOME</a></div>
+    <div class="mobile-nav-item" id="mob-about">
+      <div class="mobile-nav-link" data-nav="about" onclick="toggleMobileSub('mob-about')">협회소개 <i class="fas fa-chevron-down mobile-chevron"></i></div>
+      <div class="mobile-sub">
+        <a href="about.html#greeting"><i class="fas fa-circle"></i>인사말</a>
+        <a href="about.html#mission"><i class="fas fa-circle"></i>비전 &amp; 미션</a>
+        <a href="about.html#values"><i class="fas fa-circle"></i>협회 연혁</a>
+        <a href="about.html#history"><i class="fas fa-circle"></i>찾아오시는길</a>
+      </div>
+    </div>
+    <div class="mobile-nav-item" id="mob-edu">
+      <div class="mobile-nav-link" data-nav="education" onclick="toggleMobileSub('mob-edu')">융합코딩교육 관리·운영 <i class="fas fa-chevron-down mobile-chevron"></i></div>
+      <div class="mobile-sub">
+        <a href="education.html#cert-details"><i class="fas fa-circle"></i>교육과정 소개</a>
+        <a href="education.html#cert-details"><i class="fas fa-circle"></i>강사 자격 안내</a>
+        <a href="apply.html"><i class="fas fa-circle"></i>교육 신청</a>
+        <a href="education.html#cert-details"><i class="fas fa-circle"></i>교육 일정</a>
+      </div>
+    </div>
+    <div class="mobile-nav-item" id="mob-train">
+      <div class="mobile-nav-link" data-nav="training" onclick="toggleMobileSub('mob-train')">강사양성·연수·관리감독 <i class="fas fa-chevron-down mobile-chevron"></i></div>
+      <div class="mobile-sub">
+        <a href="training.html"><i class="fas fa-circle"></i>강사양성 과정</a>
+        <a href="training.html"><i class="fas fa-circle"></i>연수 프로그램</a>
+        <a href="apply.html"><i class="fas fa-circle"></i>강사 관리</a>
+        <a href="apply.html"><i class="fas fa-circle"></i>자격증 조회</a>
+      </div>
+    </div>
+    <div class="mobile-nav-item" id="mob-support">
+      <div class="mobile-nav-link" data-nav="support" onclick="toggleMobileSub('mob-support')">고객센터 <i class="fas fa-chevron-down mobile-chevron"></i></div>
+      <div class="mobile-sub">
+        <a href="support.html#notice"><i class="fas fa-circle"></i>공지사항</a>
+        <a href="support.html#faq"><i class="fas fa-circle"></i>FAQ</a>
+        <a href="support.html#inquiry"><i class="fas fa-circle"></i>1:1 문의</a>
+        <a href="support.html#location"><i class="fas fa-circle"></i>자료실</a>
+      </div>
+    </div>
+    <div class="mobile-nav-item"><button class="mobile-nav-link" style="background:none;border:none;width:100%;text-align:left;cursor:pointer;" onclick="document.getElementById('login-modal').style.display='flex'"><i class="fas fa-user" style="color:#50a58e;margin-right:8px;"></i>로그인/가입하기</button></div>
+  </div>
+</nav>
+
+<div id="login-modal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.5);z-index:999;align-items:center;justify-content:center;" onclick="if(event.target===this)this.style.display='none'">
+  <div style="background:#fff;border-radius:12px;padding:40px;max-width:360px;width:90%;text-align:center;">
+    <div style="width:56px;height:56px;background:#e1f5ee;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;">
+      <i class="fas fa-tools" style="color:#50a58e;font-size:22px;"></i>
+    </div>
+    <h3 style="font-size:18px;font-weight:900;color:#111;margin-bottom:8px;">준비 중입니다</h3>
+    <p style="font-size:14px;color:#666;line-height:1.6;margin-bottom:24px;">로그인/회원가입 기능은<br>현재 준비 중입니다.<br>문의사항은 고객센터를 이용해주세요.</p>
+    <div style="display:flex;gap:10px;justify-content:center;">
+      <a href="support.html#inquiry" style="background:#50a58e;color:#fff;padding:10px 20px;border-radius:6px;font-weight:700;font-size:13px;text-decoration:none;">1:1 문의하기</a>
+      <button onclick="document.getElementById('login-modal').style.display='none'" style="background:#f3f4f6;color:#555;padding:10px 20px;border-radius:6px;font-weight:700;font-size:13px;border:none;cursor:pointer;">닫기</button>
+    </div>
+  </div>
+</div>

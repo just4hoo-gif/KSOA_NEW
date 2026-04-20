@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>교육 신청 · 강사 관리 - 사단법인 대한과학진흥회 KSOA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['"Noto Sans KR"', 'sans-serif'] },
+                    colors: { theme: { salmon: '#e87a74', teal: '#50a58e', dark: '#2d3332', light: '#fdfdfd' } }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .word-break-keep { word-break: keep-all; }
+    </style>
+</head>
+<body class="font-sans text-gray-800 antialiased bg-theme-light">
+
+<div id="nav-placeholder"></div>
+<section class="relative h-64 md:h-72 flex items-center">
+    <div class="absolute inset-0 z-0">
+        <img src="i1.avif" alt="원서 접수" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gray-900/80"></div>
+    </div>
+    <div class="relative z-10 max-w-7xl mx-auto px-6 w-full">
+        <span class="inline-block bg-theme-teal text-white text-xs font-bold px-3 py-1 rounded-full mb-3 uppercase tracking-wider">APPLY</span>
+        <h1 class="text-4xl md:text-5xl font-black text-white word-break-keep">교육 신청 · 강사 관리</h1>
+        <p class="text-gray-300 mt-2 font-medium">원서 접수, 강사 관리, 자격증 조회를 한 곳에서</p>
+    </div>
+</section>
+<div class="bg-white border-b border-gray-100"><div class="max-w-7xl mx-auto px-6 py-3 flex items-center gap-2 text-sm text-gray-500 font-medium"><a href="index.html" class="hover:text-theme-teal transition"><i class="fas fa-home"></i></a><i class="fas fa-chevron-right text-xs"></i><span class="text-gray-900 font-bold">교육 신청 · 강사 관리</span></div></div>
+
+<div class="bg-white border-b border-gray-200 sticky top-[72px] z-40">
+    <div class="max-w-7xl mx-auto px-6 flex gap-0">
+        <a href="#apply" class="px-6 py-4 text-sm font-bold text-theme-teal border-b-2 border-theme-teal">원서 접수</a>
+        <a href="#manage" class="px-6 py-4 text-sm font-bold text-gray-500 hover:text-theme-teal border-b-2 border-transparent hover:border-theme-teal transition">강사 관리</a>
+        <a href="#cert" class="px-6 py-4 text-sm font-bold text-gray-500 hover:text-theme-teal border-b-2 border-transparent hover:border-theme-teal transition">자격증 조회</a>
+    </div>
+</div>
+
+<section id="apply" class="max-w-4xl mx-auto px-6 py-16">
+    <div class="mb-10">
+        <span class="inline-block bg-theme-teal/10 text-theme-teal text-xs font-bold px-3 py-1 rounded-full mb-3 uppercase tracking-wider">APPLICATION</span>
+        <h2 class="text-2xl md:text-3xl font-black text-gray-900">원서 접수</h2>
+        <p class="text-gray-500 mt-2 font-medium word-break-keep">창의융합 코딩 교육 지도사 자격 과정 원서를 접수합니다. 아래 양식을 빠짐없이 작성해 주세요.</p>
+    </div>
+    <div class="bg-white border border-gray-100 rounded-lg p-8 shadow-sm space-y-6">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div><label class="block text-xs font-bold text-gray-700 mb-2 uppercase tracking-wide">성명 *</label><input type="text" placeholder="홍길동" class="w-full border-2 border-gray-200 rounded px-4 py-3 text-sm font-medium focus:outline-none focus:border-theme-teal transition"></div>
+            <div><label class="block text-xs font-bold text-gray-700 mb-2 uppercase tracking-wide">생년월일 *</label><input type="text" placeholder="YYYY-MM-DD" class="w-full border-2 border-gray-200 rounded px-4 py-3 text-sm font-medium focus:outline-none focus:border-theme-teal transition"></div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div><label class="block text-xs font-bold text-gray-700 mb-2 uppercase tracking-wide">연락처 *</label><input type="tel" placeholder="010-0000-0000" class="w-full border-2 border-gray-200 rounded px-4 py-3 text-sm font-medium focus:outline-none focus:border-theme-teal transition"></div>
+            <div><label class="block text-xs font-bold text-gray-700 mb-2 uppercase tracking-wide">이메일 *</label><input type="email" placeholder="example@email.com" class="w-full border-2 border-gray-200 rounded px-4 py-3 text-sm font-medium focus:outline-none focus:border-theme-teal transition"></div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div><label class="block text-xs font-bold text-gray-700 mb-2 uppercase tracking-wide">신청 과정 *</label>
+            <select class="w-full border-2 border-gray-200 rounded px-4 py-3 text-sm font-medium focus:outline-none focus:border-theme-teal transition bg-white">
+                <option value="">선택하세요</option>
+                <option>융합코딩교육지도사 1급</option><option>융합코딩교육지도사 2급</option>
+                <option>융합코딩 1급</option><option>융합코딩 2급</option><option>융합코딩 3급</option>
+                <option>융합코딩 4급</option><option>융합코딩 5급</option><option>융합코딩 6급</option>
+            </select></div>
+            <div><label class="block text-xs font-bold text-gray-700 mb-2 uppercase tracking-wide">교육 희망 지역</label><input type="text" placeholder="예: 서울 강남구" class="w-full border-2 border-gray-200 rounded px-4 py-3 text-sm font-medium focus:outline-none focus:border-theme-teal transition"></div>
+        </div>
+        <div><label class="block text-xs font-bold text-gray-700 mb-2 uppercase tracking-wide">기타 문의사항</label><textarea rows="4" placeholder="궁금하신 점을 자유롭게 입력해 주세요." class="w-full border-2 border-gray-200 rounded px-4 py-3 text-sm font-medium focus:outline-none focus:border-theme-teal transition resize-none"></textarea></div>
+        <div class="flex items-start gap-3"><input type="checkbox" id="privacy-apply" class="mt-1 accent-teal-500"><label for="privacy-apply" class="text-xs text-gray-500 font-medium leading-relaxed word-break-keep">개인정보 수집 및 이용에 동의합니다. 수집된 정보는 원서 접수 및 교육 안내 목적으로만 활용됩니다.</label></div>
+        <button class="w-full bg-theme-teal hover:bg-teal-600 text-white font-black py-4 rounded text-sm uppercase tracking-widest transition"><i class="fas fa-paper-plane mr-2"></i>원서 접수하기</button>
+    </div>
+</section>
+
+<section id="manage" class="bg-gray-50 py-16">
+    <div class="max-w-4xl mx-auto px-6">
+        <div class="mb-10"><span class="inline-block bg-theme-salmon/10 text-theme-salmon text-xs font-bold px-3 py-1 rounded-full mb-3 uppercase tracking-wider">INSTRUCTOR</span><h2 class="text-2xl md:text-3xl font-black text-gray-900">강사 관리</h2><p class="text-gray-500 mt-2 font-medium word-break-keep">등록된 강사 정보를 확인하고 관리합니다.</p></div>
+        <div class="bg-white border border-gray-100 rounded-lg p-8 shadow-sm space-y-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div><label class="block text-xs font-bold text-gray-700 mb-2 uppercase tracking-wide">강사 성명 *</label><input type="text" placeholder="홍길동" class="w-full border-2 border-gray-200 rounded px-4 py-3 text-sm font-medium focus:outline-none focus:border-theme-salmon transition"></div>
+                <div><label class="block text-xs font-bold text-gray-700 mb-2 uppercase tracking-wide">강사 등록번호 *</label><input type="text" placeholder="KSOA-2024-000000" class="w-full border-2 border-gray-200 rounded px-4 py-3 text-sm font-medium focus:outline-none focus:border-theme-salmon transition"></div>
+            </div>
+            <button class="w-full bg-theme-salmon hover:bg-red-500 text-white font-black py-4 rounded text-sm uppercase tracking-widest transition"><i class="fas fa-search mr-2"></i>강사 정보 조회</button>
+            <div class="border-t border-gray-100 pt-5"><div class="bg-gray-50 rounded-lg p-6 text-center"><i class="fas fa-user-tie text-gray-300 text-4xl mb-3"></i><p class="text-gray-400 text-sm font-medium">조회 결과가 여기에 표시됩니다.</p></div></div>
+        </div>
+    </div>
+</section>
+
+<section id="cert" class="py-16">
+    <div class="max-w-4xl mx-auto px-6">
+        <div class="mb-10"><span class="inline-block bg-theme-teal/10 text-theme-teal text-xs font-bold px-3 py-1 rounded-full mb-3 uppercase tracking-wider">CERTIFICATE</span><h2 class="text-2xl md:text-3xl font-black text-gray-900">자격증 조회</h2><p class="text-gray-500 mt-2 font-medium word-break-keep">발급된 자격증의 진위 여부와 자격 정보를 조회합니다.</p></div>
+        <div class="bg-white border border-gray-100 rounded-lg p-8 shadow-sm space-y-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div><label class="block text-xs font-bold text-gray-700 mb-2 uppercase tracking-wide">성명 *</label><input type="text" placeholder="홍길동" class="w-full border-2 border-gray-200 rounded px-4 py-3 text-sm font-medium focus:outline-none focus:border-theme-teal transition"></div>
+                <div><label class="block text-xs font-bold text-gray-700 mb-2 uppercase tracking-wide">자격증 번호 *</label><input type="text" placeholder="KSOA-2024-C-000000" class="w-full border-2 border-gray-200 rounded px-4 py-3 text-sm font-medium focus:outline-none focus:border-theme-teal transition"></div>
+            </div>
+            <button class="w-full bg-theme-teal hover:bg-teal-600 text-white font-black py-4 rounded text-sm uppercase tracking-widest transition"><i class="fas fa-certificate mr-2"></i>자격증 조회하기</button>
+            <div class="border-t border-gray-100 pt-5"><div class="bg-gray-50 rounded-lg p-6 text-center"><i class="fas fa-award text-gray-300 text-4xl mb-3"></i><p class="text-gray-400 text-sm font-medium">조회 결과가 여기에 표시됩니다.</p></div></div>
+        </div>
+        <div class="mt-8 bg-theme-teal/5 border border-theme-teal/20 rounded-lg p-6">
+            <h3 class="font-black text-gray-800 mb-3 flex items-center gap-2"><i class="fas fa-info-circle text-theme-teal"></i>자격증 조회 안내</h3>
+            <ul class="text-sm text-gray-600 font-medium space-y-2 word-break-keep">
+                <li>• 자격증 번호는 자격증 하단에서 확인할 수 있습니다.</li>
+                <li>• 분실 또는 재발급 문의는 <a href="support.html#inquiry" class="text-theme-teal font-bold hover:underline">1:1 문의</a> 또는 ☎ 1544-0842로 연락 주세요.</li>
+                <li>• 민간자격정보서비스(pqi.or.kr)에서도 자격 정보를 확인하실 수 있습니다.</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="bg-theme-teal text-center py-16">
+    <div class="max-w-7xl mx-auto px-6">
+        <h2 class="text-3xl md:text-4xl font-black text-white tracking-wide word-break-keep mb-6">FUTURE VISION, 코딩 교육 강사가 답!</h2>
+        <a href="education.html" class="inline-block bg-white text-theme-teal font-black px-10 py-4 rounded hover:bg-gray-100 transition text-sm uppercase tracking-widest">교육 알아보기 →</a>
+    </div>
+</section>
+<div id="footer-placeholder"></div>
+<script src="layout.js"></script>
+</body>
+</html>
